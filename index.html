@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipalidad de Cholchol</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+
+            <div class="container">
+
+                <a class="navbar-brand fw-bold" href="#">
+                    Municipalidad de Cholchol
+                </a>
+
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-label="Abrir menú de navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#noticias">Noticias</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO -->
+        <section id="inicio"
+            class="hero d-flex align-items-center text-center text-white">
+
+            <div class="container">
+
+                <h1 class="display-3 fw-bold">
+                    Municipalidad de Cholchol
+                </h1>
+
+                <p class="lead mt-3">
+                    Comprometidos con el desarrollo y bienestar de nuestra comunidad.
+                </p>
+
+                <button id="btnMensaje"
+                    class="btn btn-light btn-lg mt-4">
+
+                    Más Información
+
+                </button>
+
+                <p id="mensajeBienvenida"
+                    class="mt-4 fs-5 fw-semibold">
+                </p>
+
+                <p id="contadorClicks" class="mt-2"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOTICIAS -->
+        <section id="noticias" class="container py-5">
+
+            <h2 class="text-center section-title">
+                Últimas Noticias
+            </h2>
+
+            <div class="row g-4 mt-4">
+
+                <div class="col-md-4">
+
+                    <article class="card noticia-card h-100 shadow-sm">
+
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop"
+                            class="card-img-top"
+                            alt="Imagen de nueva plaza ciudadana en Cholchol">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Nueva Plaza Ciudadana
+                            </h5>
+
+                            <p class="card-text">
+                                La municipalidad inaugura nuevos espacios recreativos para la comunidad.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="bg-light py-5">
+
+            <div class="container">
+
+                <h2 class="text-center section-title">
+                    Servicios Municipales
+                </h2>
+
+                <div class="row g-4 mt-4">
+
+                    <div class="col-md-4">
+
+                        <div class="servicio-box p-4 shadow-sm rounded text-center">
+
+                            <h4>Programas Sociales</h4>
+
+                            <p>
+                                Información sobre beneficios y apoyo comunitario.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="servicio-box p-4 shadow-sm rounded text-center">
+
+                            <h4>Trámites Online</h4>
+
+                            <p>
+                                Accede a certificados y solicitudes digitales.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-4">
+
+                        <div class="servicio-box p-4 shadow-sm rounded text-center">
+
+                            <h4>Emergencias</h4>
+
+                            <p>
+                                Información y números de emergencia comunal.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOM DINAMICO -->
+        <section class="container py-5 text-center">
+
+            <h2 class="section-title">
+                Noticias 
+            </h2>
+
+            <button id="btnAgregar"
+                class="btn btn-success mt-4"
+                aria-label="Agregar noticia">
+
+                Agregar Noticia
+
+            </button>
+
+            <div id="contenedorNoticias" class="mt-4"></div>
+
+        </section>
+
+
+        <!-- FORMULARIO -->
+        <section id="contacto" class="container py-5">
+
+            <h2 class="text-center section-title">
+                Formulario de Contacto
+            </h2>
+
+            <div class="row justify-content-center mt-4">
+
+                <div class="col-md-8">
+
+                    <form id="formulario"
+                        class="shadow p-4 rounded bg-white"
+                        novalidate>
+
+                        <!-- NOMBRE -->
+                        <div class="mb-3">
+
+                            <label for="nombre" class="form-label">
+                                Nombre *
+                            </label>
+
+                            <input type="text"
+                                id="nombre"
+                                class="form-control"
+                                placeholder="Ingrese su nombre">
+
+                            <small id="errorNombre"
+                                class="text-danger">
+                            </small>
+
+                        </div>
+
+
+                        <!-- CORREO -->
+                        <div class="mb-3">
+
+                            <label for="correo" class="form-label">
+                                Correo Electrónico *
+                            </label>
+
+                            <input type="email"
+                                id="correo"
+                                class="form-control"
+                                placeholder="ejemplo@correo.com">
+
+                            <small id="errorCorreo"
+                                class="text-danger">
+                            </small>
+
+                        </div>
+
+
+                        <!-- TELEFONO -->
+                        <div class="mb-3">
+
+                            <label for="telefono" class="form-label">
+                                Teléfono (Opcional)
+                            </label>
+
+                            <input type="tel"
+                                id="telefono"
+                                class="form-control"
+                                placeholder="+56 9 1234 5678">
+
+                            <small id="errorTelefono"
+                                class="text-danger">
+                            </small>
+
+                        </div>
+
+
+                        <!-- MENSAJE -->
+                        <div class="mb-3">
+
+                            <label for="mensaje" class="form-label">
+                                Mensaje *
+                            </label>
+
+                            <textarea id="mensaje"
+                                rows="5"
+                                class="form-control"
+                                placeholder="Escriba su mensaje"></textarea>
+
+                            <small id="errorMensaje"
+                                class="text-danger">
+                            </small>
+
+                        </div>
+
+                        <button type="submit"
+                            class="btn btn-primary w-100">
+
+                            Enviar Formulario
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4">
+
+        <p class="mb-0">
+            © 2026 Municipalidad de Cholchol
+        </p>
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
